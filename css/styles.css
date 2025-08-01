@@ -1,0 +1,66 @@
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100px;
+    font-weight: bold;
+    color: khaki;
+    text-align: center;
+    background-image: url("../Info/pattern.jpeg");
+}
+
+
+.brushes {
+    background-color: mediumspringgreen;
+    font-family: Helvetica;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.hacksaw {
+    float: left;
+    margin-right: 100%;
+}
+
+h3 {
+    font-family: Helvetica;
+    text-align: left;
+}
+
+p {
+    font-family: helvetica;
+    color: black;
+    text-align: left;
+}
+
+.blue  {
+    font-family: Helvetica;
+    font-weight: bold;
+    color: blue;
+}
+
+.frames {
+    background-color: lightcoral;
+    font-family: Helvetica;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+.frames-pic {
+    float: left;
+    margin-right: 100%;
+}
+
+.Paint {
+    background-color: skyblue;
+    font-family: Helvetica;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+.paint-pic {
+    float: left;
+    margin-right: 100%;
+}
